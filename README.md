@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F5B400&center=true&vCenter=true&width=620&lines=Agentic+AI+%C2%B7+Quant%2FML+Research;Building+things+that+work+in+the+dark.;Currently%3A+building+EventTSLM+%40+MAIF+Quant" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F5B400&center=true&vCenter=true&width=620&lines=Agentic+AI+Systems;ML+for+Wearables+%2B+Quant+Finance;Currently%3A+EventTSLM+%40+MAIF+Quant" alt="typing"/>
 </p>
 
 <p align="center">
@@ -12,31 +12,43 @@
   <a href="https://nealpatel.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-0d0d0f?style=for-the-badge&logo=readdotcv&logoColor=f5b400"/></a>
   <a href="https://www.linkedin.com/in/neal-patel432/"><img src="https://img.shields.io/badge/LinkedIn-0d0d0f?style=for-the-badge&logo=linkedin&logoColor=f5b400"/></a>
   <a href="mailto:nealp3034@gmail.com"><img src="https://img.shields.io/badge/Email-0d0d0f?style=for-the-badge&logo=gmail&logoColor=f5b400"/></a>
-  <img src="https://komarev.com/ghpvc/?username=nealp&color=0d0d0f&style=for-the-badge&label=VISITORS"/>
 </p>
 
 ---
 
-### `> whoami`
+### About
 
-```yaml
-name:      Neal Patel
-school:    UMass Amherst — B.S. Computer Science + Math (2028) · GPA 3.98
-location:  Greater Boston, MA
-now:       Junior Quantitative Analyst @ Minutemen Alternative Investment Fund
-building:  EventTSLM — event-conditioned time-series foundation models (MAIF Quant)
-previous:
-  - SWE Intern @ Atom Bioworks (YC W21)    # agentic AI platform for biologists (Google ADK, FastAPI)
-  - ARQ Quant Analyst @ MAIF               # multi-agent RL portfolio optimizer, 26 assets
-portfolio: https://nealpatel.vercel.app
-looking_for: SWE / ML / quant internships
-```
+I build **agentic AI systems** and **ML systems for wearable tech and quant finance/research**.
+
+- 🎓 UMass Amherst, B.S. Computer Science + Math (2028), GPA 3.98
+- 🤖 **SWE Intern @ Atom Bioworks (YC W21):** built DigiBio, a multi-agent platform on Google ADK + FastMCP
+- 📈 **Junior Quantitative Analyst @ MAIF:** building EventTSLM (text events × time-series foundation models)
+- 🏦 **Incoming Fidelity Co-op (Spring 2027):** data engineering
+- 🌐 [nealpatel.vercel.app](https://nealpatel.vercel.app)
 
 ---
 
-### `> ls ~/projects --featured`
+### Featured Projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+**🧬 DigiBio** &nbsp;<sub>Atom Bioworks (YC W21)</sub>
+<br/><sub>Multi-agent platform that turns plain-English biology requests into runnable bioinformatics workflows. Planner, runner and auditor agents work over a 33-tool FastMCP server. Raised tool-call success from 75% to <b>95%</b> and cut token use by <b>40%</b>.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/Google_ADK-0d0d0f?style=flat-square&logo=google&logoColor=f5b400"/> <img src="https://img.shields.io/badge/FastMCP-0d0d0f?style=flat-square&logoColor=f5b400"/> <img src="https://img.shields.io/badge/FastAPI-0d0d0f?style=flat-square&logo=fastapi&logoColor=f5b400"/>
+
+</td>
+<td width="50%" valign="top">
+
+**🎓 HackUMass LMS Agent** &nbsp;<sub>HackUMass 2026</sub>
+<br/><sub>Agentic study assistant layered over the LMS. Syncs Canvas, Gradescope, Piazza and Echo360 into one database, ranks every deadline, and builds study plans and quizzes that cite the exact slide or lecture timestamp.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/Python-0d0d0f?style=flat-square&logo=python&logoColor=f5b400"/> <img src="https://img.shields.io/badge/Supabase-0d0d0f?style=flat-square&logo=supabase&logoColor=f5b400"/> <img src="https://img.shields.io/badge/LLM_Agents-0d0d0f?style=flat-square&logoColor=f5b400"/>
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
@@ -87,7 +99,7 @@ looking_for: SWE / ML / quant internships
 <td width="50%" valign="top">
 
 **[⌚ Foundation Models for Wearables](https://github.com/nealp/foundationalModelsForWearableTech)**
-<br/><sub>Benchmarks TimesFM, Chronos-2 and MOMENT zero-shot vs. XGBoost & PatchTST on heart-rate forecasting, stress detection and sleep staging. Built at Hackachusetts 2026.</sub>
+<br/><sub>Benchmarks TimesFM, Chronos-2 and MOMENT zero-shot vs. XGBoost & PatchTST on heart-rate forecasting, stress detection and sleep staging.</sub>
 <br/><br/>
 <img src="https://img.shields.io/badge/PyTorch-0d0d0f?style=flat-square&logo=pytorch&logoColor=f5b400"/> <img src="https://img.shields.io/badge/XGBoost-0d0d0f?style=flat-square&logoColor=f5b400"/> <img src="https://img.shields.io/badge/Time--Series-0d0d0f?style=flat-square&logoColor=f5b400"/>
 
@@ -97,7 +109,7 @@ looking_for: SWE / ML / quant internships
 
 ---
 
-### `> cat arsenal.txt`
+### Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,java,c,go,react,nodejs,fastapi,pytorch,sklearn,postgres,sqlite,docker,git,linux,bash&theme=dark&perline=9" />
